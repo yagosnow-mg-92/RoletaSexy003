@@ -1,0 +1,173 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#0D0D1A"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:gravity="center"
+        android:padding="32dp"
+        android:minHeight="700dp">
+
+        <!-- Emoji roleta -->
+        <TextView
+            android:layout_width="100dp"
+            android:layout_height="100dp"
+            android:text="🎰"
+            android:textSize="60sp"
+            android:gravity="center"
+            android:background="@drawable/circle_pink_border"
+            android:layout_marginBottom="20dp"/>
+
+        <!-- Título -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Roleta do"
+            android:textColor="#FFFFFF"
+            android:textSize="42sp"
+            android:textStyle="bold"
+            android:gravity="center"
+            android:letterSpacing="0.05"/>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Prazer 🔥"
+            android:textColor="#FF6B9D"
+            android:textSize="42sp"
+            android:textStyle="bold"
+            android:gravity="center"
+            android:letterSpacing="0.05"
+            android:layout_marginBottom="8dp"/>
+
+        <!-- Subtítulo -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="❤️ O jogo do casal mais safado ❤️"
+            android:textColor="#FF9CC8"
+            android:textSize="15sp"
+            android:gravity="center"
+            android:layout_marginBottom="40dp"/>
+
+        <!-- Card do formulário -->
+        <androidx.cardview.widget.CardView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="24dp"
+            app:cardBackgroundColor="#1A0A2E"
+            app:cardCornerRadius="20dp"
+            app:cardElevation="8dp"
+            xmlns:app="http://schemas.android.com/apk/res-auto">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:padding="24dp">
+
+                <!-- Label Homem -->
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="👨 Nome Dele"
+                    android:textColor="#FF9CC8"
+                    android:textSize="16sp"
+                    android:textStyle="bold"
+                    android:layout_marginBottom="8dp"/>
+
+                <!-- Input Homem -->
+                <EditText
+                    android:id="@+id/etNomeHomem"
+                    android:layout_width="match_parent"
+                    android:layout_height="56dp"
+                    android:hint="Nome do homem..."
+                    android:textColorHint="#4DFFFFFF"
+                    android:textColor="#FFFFFF"
+                    android:textSize="17sp"
+                    android:paddingStart="16dp"
+                    android:paddingEnd="16dp"
+                    android:background="@drawable/input_bg"
+                    android:inputType="textPersonName|textCapWords"
+                    android:layout_marginBottom="20dp"/>
+
+                <!-- Divisor coração -->
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="horizontal"
+                    android:gravity="center_vertical"
+                    android:layout_marginBottom="20dp">
+                    <View
+                        android:layout_width="0dp"
+                        android:layout_height="1dp"
+                        android:layout_weight="1"
+                        android:background="#33FF6B9D"/>
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="  💕  "
+                        android:textSize="20sp"/>
+                    <View
+                        android:layout_width="0dp"
+                        android:layout_height="1dp"
+                        android:layout_weight="1"
+                        android:background="#33FF6B9D"/>
+                </LinearLayout>
+
+                <!-- Label Mulher -->
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="👩 Nome Dela"
+                    android:textColor="#FF9CC8"
+                    android:textSize="16sp"
+                    android:textStyle="bold"
+                    android:layout_marginBottom="8dp"/>
+
+                <!-- Input Mulher -->
+                <EditText
+                    android:id="@+id/etNomeMulher"
+                    android:layout_width="match_parent"
+                    android:layout_height="56dp"
+                    android:hint="Nome da mulher..."
+                    android:textColorHint="#4DFFFFFF"
+                    android:textColor="#FFFFFF"
+                    android:textSize="17sp"
+                    android:paddingStart="16dp"
+                    android:paddingEnd="16dp"
+                    android:background="@drawable/input_bg"
+                    android:inputType="textPersonName|textCapWords"/>
+
+            </LinearLayout>
+        </androidx.cardview.widget.CardView>
+
+        <!-- Botão Começar -->
+        <Button
+            android:id="@+id/btnComecar"
+            android:layout_width="match_parent"
+            android:layout_height="60dp"
+            android:text="🔥 Começar o Jogo! 🔥"
+            android:textSize="18sp"
+            android:textStyle="bold"
+            android:textColor="#FFFFFF"
+            android:background="@drawable/btn_pink_gradient"
+            android:layout_marginBottom="20dp"/>
+
+        <!-- Aviso 18+ -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="🔞 Exclusivo para maiores de 18 anos\nPara casais que curtem safadeza 😈"
+            android:textColor="#4DFFFFFF"
+            android:textSize="12sp"
+            android:gravity="center"
+            android:lineSpacingExtra="4dp"/>
+
+    </LinearLayout>
+</ScrollView>

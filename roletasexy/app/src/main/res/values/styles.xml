@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="AppTheme" parent="Theme.AppCompat.NoActionBar">
+        <item name="colorPrimary">#FF6B9D</item>
+        <item name="colorPrimaryDark">#0D0D1A</item>
+        <item name="colorAccent">#FF6B9D</item>
+        <item name="android:windowBackground">#0D0D1A</item>
+        <item name="android:statusBarColor">#0D0D1A</item>
+        <item name="android:navigationBarColor">#0D0D1A</item>
+    </style>
+
+    <style name="AppTheme.ResultSlide" parent="AppTheme">
+        <item name="android:windowAnimationStyle">@style/SlideUpAnimation</item>
+    </style>
+
+    <style name="SlideUpAnimation">
+        <item name="android:activityOpenEnterAnimation">@anim/slide_up</item>
+        <item name="android:activityOpenExitAnimation">@anim/fade_out</item>
+        <item name="android:activityCloseEnterAnimation">@anim/fade_in</item>
+        <item name="android:activityCloseExitAnimation">@anim/slide_down</item>
+    </style>
+
+    <style name="DialogDark" parent="Theme.AppCompat.Dialog.Alert">
+        <item name="colorPrimary">#FF6B9D</item>
+        <item name="colorAccent">#FF6B9D</item>
+        <item name="android:background">#1A0A2E</item>
+        <item name="android:textColor">#FFFFFF</item>
+        <item name="android:textColorPrimary">#FFFFFF</item>
+    </style>
+
+    <!-- Colors -->
+    <color name="bg_dark">#0D0D1A</color>
+    <color name="bg_card">#1A0A2E</color>
+    <color name="pink">#FF6B9D</color>
+    <color name="pink_dark">#C2185B</color>
+    <color name="purple">#7B61FF</color>
+    <color name="white">#FFFFFF</color>
+    <color name="white_60">#99FFFFFF</color>
+    <color name="white_30">#4DFFFFFF</color>
+</resources>
